@@ -177,18 +177,26 @@ Metrics begin appearing within 1-2 minutes of the monitoring stack starting.
 
 ## Screenshots
 
-*(Add after deployment)*
+### Terraform Creating Resources
+![Terraform Creating Resources](screenshots/01-terraform-creating-resources.png)
 
-| Screenshot | Description |
-|------------|-------------|
-| Packer build output | AMI created with Docker + Node Exporter |
-| `terraform apply` output | All resources created, IPs displayed |
-| AWS EC2 Console | All 8 instances running (1 bastion + 6 private + 1 monitoring) |
-| `docker ps` on monitoring server | Prometheus + Grafana containers running |
-| Prometheus Targets | All node_exporter endpoints UP |
-| Grafana Dashboard — CPU | CPU utilization per instance |
-| Grafana Dashboard — Memory | Memory utilization per instance |
-| SSH tunnel + bastion hop | Accessing private instances |
+### Terraform Plan Details
+![Terraform Plan Details](screenshots/02-terraform-plan-details.png)
+
+### Terraform Apply Complete — All IPs Output
+![Terraform Apply Complete](screenshots/03-terraform-apply-complete.png)
+
+### SSH Tunnel to Monitoring Server + Docker Containers Running
+![SSH Tunnel and Docker PS](screenshots/04-ssh-tunnel-docker-ps.png)
+
+### Prometheus Targets — All 6 Node Exporters UP
+![Prometheus Targets](screenshots/05-prometheus-targets.png)
+
+### Grafana Dashboard — CPU & Memory Utilization per Instance
+![Grafana Dashboard](screenshots/06-grafana-dashboard.png)
+
+### AWS EC2 Console — All Instances Running
+![AWS EC2 Instances](screenshots/07-aws-ec2-instances.png)
 
 ## Cleanup
 
